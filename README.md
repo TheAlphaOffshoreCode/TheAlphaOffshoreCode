@@ -1,67 +1,57 @@
-# 🌊 The Alpha Offshore Code — software for clearer offshore decisions
+<div align="center">
 
-> Open-source, local-first software for connecting offshore assets, vessels, people, activities and environmental conditions into an operational picture that teams can inspect and trust.
+# William Oliveira
 
-[![Offshore engineering](https://img.shields.io/badge/domain-offshore_engineering-0d3641)](https://github.com/TheAlphaOffshoreCode) [![Open source](https://img.shields.io/badge/principle-open_source-0d3641)](https://github.com/TheAlphaOffshoreCode?tab=repositories) [![Local first](https://img.shields.io/badge/principle-local--first-0d3641)](https://github.com/TheAlphaOffshoreCode) [![Status](https://img.shields.io/badge/status-building_in_public-ff7a1a)](https://github.com/TheAlphaOffshoreCode?tab=repositories)
+### Offshore operations · maritime systems · open-source engineering
 
-**Profile status:** active open-source offshore systems. Projects state clearly when data is simulated, when a provider is replaceable and what remains unvalidated.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-thealphacode-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thealphacode/)
+[![Instagram](https://img.shields.io/badge/Instagram-@the__offshorecode-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/the_offshorecode/)
+[![GitHub](https://img.shields.io/badge/GitHub-TheAlphaOffshoreCode-0d3641?style=flat-square&logo=github&logoColor=white)](https://github.com/TheAlphaOffshoreCode)
+
+</div>
 
 ---
 
-## Why this exists
+I build offshore software with one question in mind: **does it make the operation clearer without hiding its limits?**
 
-Offshore operations often span separate systems for assets, vessels, personnel, schedules, weather and risk. Information can be technically available yet still be difficult to connect, challenge or act on.
+My work connects assets, vessels, people, schedules and meteocean conditions into software that teams can inspect and evolve. I favour local-first architecture, explicit simulated-data boundaries, practical safeguards and systems that preserve human accountability.
 
-The Alpha Offshore Code builds practical software to reduce that fragmentation. The work favours inspectable architecture, self-hostable development paths, explicit operational limits and human accountability over opaque automation.
+## What I work with
 
-## What the work focuses on
-
-| Area | Intent |
+| Area | Focus |
 | --- | --- |
-| Operational coordination | Connect work, assets, people, vessels and constraints in one usable view. |
-| Local-first systems | Make a complete development environment runnable without mandatory paid providers. |
-| Simulated integrations | Keep external-data simulators honest, labelled and replaceable. |
-| Verifiable controls | Build tenant boundaries, audit trails, RBAC, validation and reproducible checks into the product. |
-| Human-led operations | Support qualified decisions; never present software output as a safety authority. |
+| **Operations** | offshore assets, vessels, POB, activities, operational windows |
+| **Backend & data** | TypeScript, Fastify, PostgreSQL, PostGIS, APIs and domain events |
+| **Reliability & security** | tenant isolation, RBAC, audit trails, validation and automated checks |
+| **Delivery** | Docker Compose, CI/CD, self-hosted and reproducible environments |
 
-## How the projects are built
+## Featured project
+
+### [Ocean Command](https://github.com/TheAlphaOffshoreCode/ocean-command) — one operational picture for offshore work
+
+> An open-source platform for coordinating offshore assets, vessels, people, activities and environmental constraints.
+
+Ocean Command combines multi-tenant controls, activity scheduling, resource conflicts, a GeoJSON operations map, authenticated real-time events, simulated vessel positions and simulated meteocean windows. Every simulator is explicit about its data mode; it supports coordination and never replaces qualified operational approval.
+
+[![Repository](https://img.shields.io/badge/Explore-Ocean_Command-0d3641?style=flat-square&logo=github&logoColor=white)](https://github.com/TheAlphaOffshoreCode/ocean-command)
+[![License](https://img.shields.io/badge/License-Apache--2.0-0d3641?style=flat-square)](https://github.com/TheAlphaOffshoreCode/ocean-command/blob/main/LICENSE)
 
 ```text
-Operational users
-       │
-       ▼
-Clear web interfaces ── maps, schedules, alerts and operational context
-       │
-       ▼
-Modular APIs ── validation, tenant scope, roles, audit and domain events
-       │
-       ├── PostgreSQL / PostGIS ── operational source of truth
-       ├── Local simulators ── explicit, replaceable external-data boundaries
-       └── Docker Compose ── reproducible self-hosted development
+Offshore operation
+        │
+        ├── Assets, vessels and people
+        ├── Activities, dependencies and resources
+        ├── Simulated meteocean conditions
+        └── Auditable events + operational view
 ```
-
-## Featured work
-
-| Project | What it demonstrates |
-| --- | --- |
-| [Ocean Command](https://github.com/TheAlphaOffshoreCode/ocean-command) | A unified offshore operations command platform: multi-tenant controls, assets, vessels, people, activities, real-time events and simulated meteocean windows. |
-
-Each repository documents its architecture, local setup, checks, security limits and honest roadmap. Source code and simulated datasets are not a substitute for qualified offshore approval or live operational controls.
-
-## Engineering principles
-
-- Prefer composable, open-source components over mandatory vendor lock-in.
-- Label simulated data and keep provider adapters replaceable.
-- Enforce organization scope and authorization in the backend, not only in the interface.
-- Record consequential authenticated changes through auditable events.
-- Test and document the path that users actually run.
 
 ## Connect
 
-- [Instagram — @the_offshorecode](https://www.instagram.com/the_offshorecode/)
-- [LinkedIn — William Oliveira](https://www.linkedin.com/in/thealphacode/)
-- [GitHub — The Alpha Offshore Code](https://github.com/TheAlphaOffshoreCode)
+- [LinkedIn](https://www.linkedin.com/in/thealphacode/)
+- [Instagram](https://www.instagram.com/the_offshorecode/)
 
-## Current direction
+<div align="center">
 
-The active roadmap expands from operational coordination into alert lifecycles, deterministic rules, the operational graph, offline resilience and production hardening. Follow the project repositories for the implementation evidence behind each increment.
+<sub>Build for the operation. Keep the limits visible.</sub>
+
+</div>
