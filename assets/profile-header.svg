@@ -37,10 +37,25 @@
       .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: 985px 154px; }
       .route { stroke-dasharray: 8 10; animation: route 7s linear infinite; }
       .telemetry { animation: drift 9s linear infinite; }
+      .drone-one,
+      .drone-two {
+        offset-path: path("M650 244C724 174 789 250 856 182S974 246 1105 190");
+        offset-rotate: 0deg;
+        animation: fly 9s linear infinite;
+      }
+      .drone-two { animation-delay: -4.5s; }
       @keyframes pulse { 50% { transform: scale(1.08); opacity: .45; } }
       @keyframes route { to { stroke-dashoffset: -72; } }
       @keyframes drift { 50% { transform: translateY(7px); opacity: .55; } }
-      @media (prefers-reduced-motion: reduce) { .pulse,.route,.telemetry { animation: none; } }
+      @keyframes fly {
+        from { offset-distance: 0%; }
+        to { offset-distance: 100%; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse,.route,.telemetry,.drone-one,.drone-two { animation: none; }
+        .drone-one { offset-distance: 38%; }
+        .drone-two { offset-distance: 88%; }
+      }
     </style>
   </defs>
   <g clip-path="url(#frame)">
@@ -67,8 +82,12 @@
 
     <g aria-hidden="true">
       <path class="route" d="M650 244C724 174 789 250 856 182S974 246 1105 190" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-opacity="0.7"/>
-      <use href="#quadcopter" transform="translate(824 215) rotate(-8) scale(0.9)" color="#7dd3fc" opacity="0.96"/>
-      <use href="#quadcopter" transform="translate(1102 188) rotate(9) scale(0.68)" color="#dbeafe" opacity="0.9"/>
+      <g class="drone-one" color="#7dd3fc" opacity="0.96">
+        <use href="#quadcopter" transform="scale(0.9)"/>
+      </g>
+      <g class="drone-two" color="#dbeafe" opacity="0.9">
+        <use href="#quadcopter" transform="scale(0.68)"/>
+      </g>
     </g>
 
     <rect x="64" y="57" width="72" height="5" rx="2.5" fill="url(#accent)"/>
