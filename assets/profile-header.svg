@@ -37,6 +37,15 @@
       .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: 985px 154px; }
       .route { stroke-dasharray: 8 10; animation: route 7s linear infinite; }
       .telemetry { animation: drift 9s linear infinite; }
+      .radar-sweep {
+        animation: sweep 6s linear infinite;
+        transform-origin: 985px 154px;
+      }
+      .radar-contact { animation: detect 6s ease-out infinite; }
+      .contact-a { animation-delay: -0.7s; }
+      .contact-b { animation-delay: -2.4s; }
+      .contact-c { animation-delay: -3.8s; }
+      .contact-d { animation-delay: -5.1s; }
       .drone-one,
       .drone-two {
         offset-path: path("M650 244C724 174 789 250 856 182S974 246 1105 190");
@@ -47,14 +56,21 @@
       @keyframes pulse { 50% { transform: scale(1.08); opacity: .45; } }
       @keyframes route { to { stroke-dashoffset: -72; } }
       @keyframes drift { 50% { transform: translateY(7px); opacity: .55; } }
+      @keyframes sweep { to { transform: rotate(360deg); } }
+      @keyframes detect {
+        0%, 78%, 100% { opacity: 0.16; }
+        4% { opacity: 1; }
+        14% { opacity: 0.42; }
+      }
       @keyframes fly {
         from { offset-distance: 0%; }
         to { offset-distance: 100%; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .pulse,.route,.telemetry,.drone-one,.drone-two { animation: none; }
+        .pulse,.route,.telemetry,.drone-one,.drone-two,.radar-sweep,.radar-contact { animation: none; }
         .drone-one { offset-distance: 38%; }
         .drone-two { offset-distance: 88%; }
+        .radar-contact { opacity: 0.65; }
       }
     </style>
   </defs>
@@ -75,9 +91,27 @@
       <circle cx="985" cy="154" r="72" fill="none" stroke="#58a6ff" stroke-opacity="0.31"/>
       <circle cx="985" cy="154" r="37" fill="none" stroke="#7dd3fc" stroke-opacity="0.4"/>
       <path d="M877 154h216M985 46v216" stroke="#58a6ff" stroke-opacity="0.2"/>
-      <path d="M985 154l72-72" stroke="#7dd3fc" stroke-opacity="0.62"/>
+      <g class="radar-sweep">
+        <path d="M985 154L1057 82A102 102 0 0 1 1083 119Z" fill="#7dd3fc" fill-opacity="0.09"/>
+        <path d="M985 154L1057 82" stroke="#7dd3fc" stroke-width="2" stroke-opacity="0.72"/>
+      </g>
       <circle class="pulse" cx="985" cy="154" r="7" fill="#2f81f7"/>
-      <circle cx="1057" cy="82" r="5" fill="#7dd3fc"/>
+      <g class="radar-contact contact-a" transform="translate(1057 82)">
+        <circle r="4" fill="#7dd3fc"/>
+        <circle r="9" fill="none" stroke="#7dd3fc" stroke-opacity="0.55"/>
+      </g>
+      <g class="radar-contact contact-b" transform="translate(1037 202)">
+        <circle r="3.5" fill="#58a6ff"/>
+        <circle r="8" fill="none" stroke="#58a6ff" stroke-opacity="0.5"/>
+      </g>
+      <g class="radar-contact contact-c" transform="translate(930 118)">
+        <circle r="3.5" fill="#7dd3fc"/>
+        <circle r="8" fill="none" stroke="#7dd3fc" stroke-opacity="0.5"/>
+      </g>
+      <g class="radar-contact contact-d" transform="translate(1072 156)">
+        <circle r="3" fill="#58a6ff"/>
+        <circle r="7" fill="none" stroke="#58a6ff" stroke-opacity="0.45"/>
+      </g>
     </g>
 
     <g aria-hidden="true">
