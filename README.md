@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="William Oliveira — software engineer building offshore operational systems" />
+  <img src="./assets/profile-header.svg" width="100%" alt="William Oliveira — software and AI engineer building offshore operational systems" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## Engineering a clearer offshore operational picture
 
-I am a software engineer and certified offshore RPAS pilot focused on **maritime operations,
+I am a software and AI engineer, and a certified offshore RPAS pilot, focused on **maritime operations,
 operational intelligence, and accountable automation**.
 
 My work turns fragmented operational data into systems that people can inspect, challenge, and
